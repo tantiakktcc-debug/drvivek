@@ -1,0 +1,112 @@
+<!-- Quick Navigation Floating Button -->
+<div id="quickNav" class="fixed bottom-6 right-6 z-50">
+    <button id="quickNavButton" class="bg-blue-600 hover:bg-blue-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+        </svg>
+        <span class="sr-only">Open Navigation Menu</span>
+    </button>
+    
+    <!-- Navigation Menu (initially hidden) -->
+    <div id="navMenu" class="hidden absolute bottom-20 right-0 w-64 bg-white rounded-lg shadow-xl overflow-hidden">
+        <div class="p-4 bg-blue-600 text-white">
+            <h3 class="text-lg font-semibold">
+                <span class="lang-hi">जल्दी नेविगेशन</span>
+                <span class="lang-en hidden">Quick Navigation</span>
+            </h3>
+        </div>
+        <div class="divide-y divide-gray-200">
+            <a href="../index.html" class="block px-4 py-3 hover:bg-gray-50 transition-colors">
+                <span class="lang-hi flex items-center">
+                    <svg class="h-5 w-5 mr-2 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                    </svg>
+                    होम
+                </span>
+                <span class="lang-en hidden flex items-center">
+                    <svg class="h-5 w-5 mr-2 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                    </svg>
+                    Home
+                </span>
+            </a>
+            <a href="../index.html#about" class="block px-4 py-3 hover:bg-gray-50 transition-colors">
+                <span class="lang-hi">हमारे बारे में</span>
+                <span class="lang-en hidden">About Us</span>
+            </a>
+            <a href="../index.html#services" class="block px-4 py-3 hover:bg-gray-50 transition-colors">
+                <span class="lang-hi">सेवाएं</span>
+                <span class="lang-en hidden">Services</span>
+            </a>
+            <a href="../pages/doctors.html" class="block px-4 py-3 hover:bg-gray-50 transition-colors">
+                <span class="lang-hi">डॉक्टर</span>
+                <span class="lang-en hidden">Doctors</span>
+            </a>
+            <a href="../pages/blog.html" class="block px-4 py-3 hover:bg-gray-50 transition-colors">
+                <span class="lang-hi">ब्लॉग</span>
+                <span class="lang-en hidden">Blog</span>
+            </a>
+            <a href="../pages/contact.html" class="block px-4 py-3 hover:bg-gray-50 transition-colors">
+                <span class="lang-hi">संपर्क</span>
+                <span class="lang-en hidden">Contact</span>
+            </a>
+            <a href="../pages/map.html" class="block px-4 py-3 hover:bg-gray-50 transition-colors">
+                <span class="lang-hi">हमारा स्थान</span>
+                <span class="lang-en hidden">Our Location</span>
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- Quick Navigation Script -->
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const quickNavButton = document.getElementById('quickNavButton');
+        const navMenu = document.getElementById('navMenu');
+        
+        // Toggle menu on button click
+        quickNavButton.addEventListener('click', function(e) {
+            e.preventDefault();
+            navMenu.classList.toggle('hidden');
+        });
+        
+        // Close menu when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!quickNavButton.contains(e.target) && !navMenu.contains(e.target)) {
+                navMenu.classList.add('hidden');
+            }
+        });
+        
+        // Close menu after clicking a link (for mobile)
+        const navLinks = navMenu.querySelectorAll('a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                navMenu.classList.add('hidden');
+            });
+        });
+    });
+</script>
+
+<style>
+    /* Animation for the quick nav button */
+    #quickNavButton {
+        animation: pulse 2s infinite;
+    }
+    
+    @keyframes pulse {
+        0% {
+            box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.7);
+        }
+        70% {
+            box-shadow: 0 0 0 10px rgba(37, 99, 235, 0);
+        }
+        100% {
+            box-shadow: 0 0 0 0 rgba(37, 99, 235, 0);
+        }
+    }
+    
+    /* Smooth transitions */
+    #navMenu {
+        transition: all 0.3s ease-in-out;
+    }
+</style>

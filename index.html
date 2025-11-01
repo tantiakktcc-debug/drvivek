@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Vivek Sharma - Neurologist & Neurosurgeon, Varanasi</title>
+    <meta name="description" content="Official website of Dr. Vivek Sharma, renowned neurologist and neurosurgeon in Varanasi. Book appointments, find clinic location, and learn about his expertise.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+    <!-- Header -->
+    <div id="header-placeholder"></div>
+    
+    <script>
+        // Load header
+        fetch('_includes/header.html')
+            .then(response => response.text())
+            .then(html => {
+                document.getElementById('header-placeholder').innerHTML = html;
+            });
+    </script>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="bg-blue-50 py-16 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row items-center gap-8">
+                    <!-- Text Content -->
+                    <div class="md:w-1/2 text-center md:text-left">
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-blue-800 leading-tight">
+                            Dr. Vivek Sharma
+                        </h1>
+                        <p class="mt-4 text-xl sm:text-2xl text-gray-700">
+                            Renowned Neurologist & Neurosurgeon in Varanasi
+                        </p>
+                        <p class="mt-6 text-lg text-gray-600">
+                            Providing expert care for brain, spine, and nervous system disorders. Former Professor at Banaras Hindu University (BHU).
+                        </p>
+                        <div class="mt-10">
+                            <a href="#appointments" class="bg-blue-600 text-white px-8 py-3 rounded-lg text-lg font-medium hover:bg-blue-700 transition duration-300 shadow-lg">
+                                Book an Appointment
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Image -->
+                    <div class="md:w-1/2 mt-10 md:mt-0">
+                        <img src="https://placehold.co/600x400/E0E7FF/4B5563?text=Dr.+Vivek+Sharma+Clinic" alt="Dr. Vivek Sharma's Clinic" class="rounded-xl shadow-2xl object-cover w-full h-full">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Dr. Sharma -->
+        <section id="about" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">
+                        About Dr. Vivek Sharma
+                    </h2>
+                    <p class="mt-4 text-lg text-gray-600">
+                        A dedicated specialist with decades of experience.
+                    </p>
+                </div>
+                <div class="mt-16 flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/2">
+                        <img src="https://placehold.co/600x400/F3F4F6/4B5563?text=Dr.+Vivek+Sharma" alt="Dr. Vivek Sharma" class="rounded-xl shadow-xl object-cover w-full">
+                    </div>
+                    <div class="md:w-1/2">
+                        <p class="text-lg text-gray-700 leading-relaxed">
+                            Dr. Vivek Sharma is a highly respected neurosurgeon and neurologist in Varanasi, formerly associated with Banaras Hindu University (BHU) as a professor. His extensive qualifications include <span class="font-semibold">MBBS, MS, and MCh</span>, underpinning his deep expertise in neurological care.
+                        </p>
+                        <ul class="mt-6 space-y-4">
+                            <li class="flex items-start">
+                                <svg class="flex-shrink-0 h-6 w-6 text-blue-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span class="ml-3 text-lg text-gray-700"><span class="font-semibold">Affiliation:</span> Previously a Professor at Banaras Hindu University (BHU).</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="flex-shrink-0 h-6 w-6 text-blue-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span class="ml-3 text-lg text-gray-700"><span class="font-semibold">Qualifications:</span> MBBS, MS (General Surgery), MCh (Neurosurgery).</span>
+                            </li>
+                        </ul>
+                        <div class="mt-8 p-6 bg-blue-50 border-l-4 border-blue-500 rounded-r-lg">
+                            <p class="text-xl italic text-blue-800">
+                                "My mission is to serve humanity through dedicated practice, advanced knowledge, and compassionate care for every patient."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Areas of Expertise -->
+        <section id="services" class="py-16 sm:py-24 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">
+                        Areas of Expertise
+                    </h2>
+                    <p class="mt-4 text-lg text-gray-600">
+                        Comprehensive care for a wide range of neurological conditions.
+                    </p>
+                </div>
+                <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Service 1 -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg transform hover:scale-105 transition duration-300">
+                        <div class="flex items-center justify-center h-16 w-16 bg-blue-100 text-blue-700 rounded-full">
+                            <!-- Simple Brain Icon -->
+                            <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4.871 14.71a8.966 8.966 0 01-1.605-4.21c0-4.966 4.033-9 8.999-9s9 4.034 9 9a8.966 8.966 0 01-1.605 4.21m-14.789 0A8.966 8.966 0 0012.265 18c4.966 0 9-4.034 9-9 .001-1.571-.403-3.042-1.116-4.29m-16.768 4.29A8.966 8.966 0 0112.265 6c1.571 0 3.042.403 4.29 1.116m0 0A8.966 8.966 0 0118 13.79c0 4.966-4.034 9-9 9s-9-4.034-9-9a8.966 8.966 0 013.79-7.174m0 0A8.966 8.966 0 0012.265 18c1.571 0 3.042-.403 4.29-1.116" />
+                            </svg>
+                        </div>
+                        <h3 class="mt-6 text-2xl font-semibold text-gray-900">Brain & Spinal Cord Diseases</h3>
+                        <p class="mt-4 text-gray-600">
+                            Expert diagnosis and treatment for tumors, injuries, infections, and other conditions affecting the central nervous system.
+                        </p>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg transform hover:scale-105 transition duration-300">
+                        <div class="flex items-center justify-center h-16 w-16 bg-blue-100 text-blue-700 rounded-full">
+                            <!-- Simple Person Icon -->
+                            <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                            </svg>
+                        </div>
+                        <h3 class="mt-6 text-2xl font-semibold text-gray-900">Neurodegenerative Disorders</h3>
+                        <p class="mt-4 text-gray-600">
+                            Compassionate management of conditions like Parkinson's disease, Alzheimer's, and other memory and movement disorders.
+                        </p>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg transform hover:scale-105 transition duration-300">
+                        <div class="flex items-center justify-center h-16 w-16 bg-blue-100 text-blue-700 rounded-full">
+                            <!-- Simple Child Icon -->
+                            <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-2.238M11 5.312A3 3 0 0114 8v1a4 4 0 01-4 4H8a4 4 0 01-4-4V8a3 3 0 013-2.688M12 9a3 3 0 100-6 3 3 0 000 6z" />
+                            </svg>
+                        </div>
+                        <h3 class="mt-6 text-2xl font-semibold text-gray-900">Pediatric Neurology</h3>
+                        <p class="mt-4 text-gray-600">
+                            Specialized care for neurological disorders in children, including epilepsy, developmental delays, and congenital conditions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Appointment & Fraud Warning -->
+        <section id="appointments" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">
+                        Book Your Appointment
+                    </h2>
+                </div>
+
+                <!-- OFFICIAL NOTICE -->
+                <div class="mt-12 max-w-4xl mx-auto bg-yellow-100 border-l-4 border-yellow-500 text-yellow-800 p-6 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-bold">Official Clinic Notice</h3>
+                    <p class="mt-2 text-lg">
+                        This is the <span class="font-semibold underline">ONLY</span> official clinic of Dr. Vivek Sharma in Varanasi. We do not have any other branches. Please be aware of any misinformation.
+                    </p>
+                </div>
+
+                <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <!-- How to Book -->
+                    <div class="bg-gray-50 p-8 rounded-xl shadow-lg">
+                        <h3 class="text-2xl font-semibold text-gray-900">How to Book</h3>
+                        <p class="mt-4 text-lg text-gray-700">
+                            Please choose one of the following official methods to schedule your consultation.
+                        </p>
+                        <div class="mt-6 space-y-4">
+                            <div>
+                                <h4 class="text-xl font-semibold text-blue-700">1. By Phone</h4>
+                                <p class="text-gray-700">Call our clinic directly to book your slot.</p>
+                                <a href="tel:+919876543210" class="text-2xl font-bold text-gray-900 hover:text-blue-600 transition duration-300">+91-98765 43210</a>
+                                <p class="text-sm text-gray-500">(Please call during clinic hours)</p>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-semibold text-blue-700">2. In-Person at Clinic</h4>
+                                <p class="text-gray-700">Visit our clinic registration counter to book an appointment in person.</p>
+                                <p class="text-gray-700 font-medium">Address: Sri Ram Nagar Colony, Manduwadih, Varanasi</p>
+                            </div>
+                        </div>
+                        <div class="mt-8 border-t pt-6">
+                            <h4 class="text-xl font-semibold text-gray-900">Consultation Fee</h4>
+                            <p class="text-4xl font-bold text-blue-700 mt-2">₹ 500 /-</p>
+                            <p class="text-gray-600">(To be paid only at the clinic counter)</p>
+                        </div>
+                    </div>
+
+                    <!-- FRAUD WARNING -->
+                    <div class="bg-red-100 border-4 border-red-500 p-8 rounded-xl shadow-2xl">
+                        <h3 class="text-3xl font-bold text-red-800 flex items-center">
+                            <svg class="h-10 w-10 mr-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                            </svg>
+                            BEWARE OF FRAUD!
+                        </h3>
+                        <p class="mt-4 text-lg text-red-700 leading-relaxed">
+                            Some fraudulent persons may ask for money (via UPI, bank transfer, etc.) to "book an appointment fast" or "confirm your slot."
+                        </p>
+                        <ul class="mt-4 space-y-2 list-disc list-inside text-red-700 font-semibold">
+                            <li><span class="font-bold text-red-900">DO NOT</span> give money to anyone online or over the phone.</li>
+                            <li>Official appointments are <span class="font-bold text-red-900">ONLY</span> made via the phone number listed on this website or at the clinic.</li>
+                            <li>The consultation fee of <span class="font-bold text-red-900">Rs. 500/-</span> is <span class="font-bold text-red-900">ONLY</span> to be paid at the clinic registration counter.</li>
+                        </ul>
+                        <p class="mt-4 text-lg text-red-700">
+                            We are not responsible for any payments made to third-party individuals or agents.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Clinic Gallery & Info -->
+        <section id="clinic-info" class="py-16 sm:py-24 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">
+                        Our Clinic
+                    </h2>
+                    <p class="mt-4 text-lg text-gray-600">
+                        A modern, welcoming, and safe environment for your care.
+                    </p>
+                </div>
+                <!-- Gallery -->
+                <div class="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <img src="https://placehold.co/600x400/E0E7FF/4B5563?text=Clinic+Reception" alt="Clinic Reception" class="rounded-xl shadow-lg w-full h-64 object-cover">
+                    <img src="https://placehold.co/600x400/E0E7FF/4B5563?text=Waiting+Area" alt="Clinic Waiting Area" class="rounded-xl shadow-lg w-full h-64 object-cover">
+                    <img src="https://placehold.co/600x400/E0E7FF/4B5563?text=Consultation+Room" alt="Clinic Consultation Room" class="rounded-xl shadow-lg w-full h-64 object-cover">
+                </div>
+                <!-- Free Consultation Campaign -->
+                <div class="mt-16 max-w-4xl mx-auto bg-blue-100 border-l-4 border-blue-500 text-blue-800 p-6 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-bold">Free Consultation Campaigns</h3>
+                    <p class="mt-2 text-lg">
+                        As part of our mission to serve the community, we occasionally organize free consultation camps. Please call our clinic number or inquire at the reception to know about any upcoming events.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Location -->
+        <section id="contact" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">
+                        Visit Us
+                    </h2>
+                    <p class="mt-4 text-lg text-gray-600">
+                        Find our clinic and get in touch.
+                    </p>
+                </div>
+                <div class="mt-16 grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <!-- Contact Info -->
+                    <div class="bg-gray-50 p-8 rounded-xl shadow-lg">
+                        <h3 class="text-2xl font-semibold text-gray-900">Contact Details</h3>
+                        <div class="mt-6 space-y-6">
+                            <!-- Address -->
+                            <div>
+                                <h4 class="text-lg font-medium text-gray-500">Address</h4>
+                                <p class="text-xl text-gray-800 font-semibold">
+                                    Vivek Sharma Clinic,
+                                    <br>Sri Ram Nagar Colony, Manduwadih,
+                                    <br>Varanasi, Uttar Pradesh 221010
+                                </p>
+                            </div>
+                            <!-- Phone -->
+                            <div>
+                                <h4 class="text-lg font-medium text-gray-500">Phone</h4>
+                                <a href="tel:+919876543210" class="text-xl text-blue-700 font-semibold hover:underline">+91-98765 43210</a>
+                            </div>
+                            <!-- Email -->
+                            <div>
+                                <h4 class="text-lg font-medium text-gray-500">Email</h4>
+                                <a href="mailto:info@drviveksharmaclinic.com" class="text-xl text-blue-700 font-semibold hover:underline">info@drviveksharmaclinic.com</a>
+                                <p class="text-sm text-gray-500">(Placeholder email)</p>
+                            </div>
+                            <!-- Hours -->
+                            <div>
+                                <h4 class="text-lg font-medium text-gray-500">Clinic Hours</h4>
+                                <p class="text-xl text-gray-800 font-semibold">Monday - Saturday</p>
+                                <p class="text-gray-700">9:00 AM - 5:00 PM</p>
+                                <p class="text-gray-700">Sunday: Closed</p>
+                                <p class="text-sm text-gray-500">(Hours are approximate, please call to confirm)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map -->
+                    <div class="rounded-xl shadow-lg overflow-hidden">
+                        <!-- Using a static map placeholder is safer. A direct link is provided on the button. -->
+                        <div class_="w-full h-80 bg-gray-200 flex items-center justify-center">
+                            <img src="https://placehold.co/600x400/E0E7FF/4B5563?text=Clinic+Location+Map" alt="Map of clinic location" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 bg-gray-50">
+                            <a href="https://maps.app.goo.gl/iVspmsk8G2ZWYP8N6" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-blue-600 text-white px-8 py-3 rounded-lg text-lg font-medium hover:bg-blue-700 transition duration-300">
+                                Open in Google Maps
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+    
+    <script>
+        // Load footer
+        fetch('_includes/footer.html')
+            .then(response => response.text())
+            .then(html => {
+                document.getElementById('footer-placeholder').innerHTML = html;
+            });
+    </script>
+    
+    <!-- Quick Navigation -->
+    <div id="quick-navigation-placeholder"></div>
+    <script>
+        // Load quick navigation
+        fetch('_includes/quick-navigation.html')
+            .then(response => response.text())
+            .then(html => {
+                document.getElementById('quick-navigation-placeholder').outerHTML = html;
+            });
+    </script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!-- Header & Navigation -->
+<header class="bg-white shadow-md sticky top-0 z-50">
+    <!-- Top Bar -->
+    <div class="bg-gradient-to-r from-blue-700 to-blue-600 text-white py-2 px-4 text-sm">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+            <!-- Contact Info -->
+            <div class="flex items-center space-x-4 rtl:space-x-reverse mb-2 md:mb-0">
+                <div class="flex items-center">
+                    <svg class="w-4 h-4 mr-1 rtl:ml-1 rtl:mr-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                    </svg>
+                    <a href="tel:+919876543210" class="hover:underline">+91 98765 43210</a>
+                </div>
+                <div class="hidden md:flex items-center">
+                    <svg class="w-4 h-4 mr-1 rtl:ml-1 rtl:mr-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                    <a href="mailto:info@drviveksharma.com" class="hover:underline">info@drviveksharma.com</a>
+                </div>
+            </div>
+            
+            <!-- Language Switcher -->
+            <div class="flex items-center space-x-2 rtl:space-x-reverse">
+                <span class="lang-hi">भाषा:</span>
+                <span class="lang-en hidden">Language:</span>
+                <button onclick="changeLanguage('hi')" class="px-3 py-1 rounded-full text-sm hover:bg-blue-600 transition-colors" id="lang-hi">
+                    <span class="lang-hi">हिंदी</span>
+                    <span class="lang-en hidden">Hindi</span>
+                </button>
+                <button onclick="changeLanguage('en')" class="px-3 py-1 rounded-full text-sm hover:bg-blue-600 transition-colors" id="lang-en">
+                    <span class="lang-hi">अंग्रेज़ी</span>
+                    <span class="lang-en hidden">English</span>
+                </button>
+            </div>
+        </div>
+    </div>
+    <!-- Main Navigation -->
+    <nav class="container">
+        <div class="flex justify-between items-center h-20">
+            <!-- Logo / Clinic Name -->
+            <div class="flex-shrink-0">
+                <a href="../index.html" class="flex items-center space-x-2 rtl:space-x-reverse">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+                        <svg class="w-8 h-8 text-blue-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold bg-gradient-to-r from-blue-700 to-blue-600 bg-clip-text text-transparent lang-hi">डॉ. विवेक शर्मा</div>
+                        <div class="text-2xl font-bold bg-gradient-to-r from-blue-700 to-blue-600 bg-clip-text text-transparent lang-en hidden">Dr. Vivek Sharma</div>
+                        <div class="text-xs text-gray-500">
+                            <span class="lang-hi">न्यूरोलॉजिस्ट एवं न्यूरोसर्जन</span>
+                            <span class="lang-en hidden">Neurologist & Neurosurgeon</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            
+            <!-- Navigation Links -->
+            <div class="hidden md:flex items-center space-x-1 rtl:space-x-reverse">
+                <a href="../index.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors lang-hi">होम</a>
+                <a href="../index.html#about" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors lang-hi">हमारे बारे में</a>
+                <a href="../index.html#services" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors lang-hi">सेवाएं</a>
+                <a href="../pages/doctors.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors lang-hi">डॉक्टर</a>
+                <a href="../pages/blog.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors lang-hi">ब्लॉग</a>
+                <a href="../pages/contact.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors lang-hi">संपर्क</a>
+                <a href="../pages/map.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors lang-hi">लोकेशन</a>
+                
+                <a href="../index.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors lang-en hidden">Home</a>
+                <a href="../index.html#about" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors lang-en hidden">About</a>
+                <a href="../index.html#services" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors lang-en hidden">Services</a>
+                <a href="../pages/doctors.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors lang-en hidden">Doctors</a>
+                <a href="../pages/blog.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors lang-en hidden">Blog</a>
+                <a href="../pages/contact.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors lang-en hidden">Contact</a>
+                <a href="../pages/map.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors lang-en hidden">Location</a>
+                
+                <a href="appointment.html" class="ml-2 px-6 py-2 bg-gradient-to-r from-blue-600 to-blue-700 text-white font-medium rounded-lg hover:from-blue-700 hover:to-blue-800 transition-all shadow-md hover:shadow-lg" id="nav-appointment">
+                    <span class="lang-hi">अपॉइंटमेंट</span>
+                    <span class="lang-en hidden">Appointment</span>
+                </a>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500">
+                    <span class="sr-only">Open main menu</span>
+                    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="md:hidden hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="../index.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 lang-hi">होम</a>
+                <a href="../index.html#about" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 lang-hi">हमारे बारे में</a>
+                <a href="../index.html#services" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 lang-hi">सेवाएं</a>
+                <a href="../pages/doctors.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 lang-hi">डॉक्टर</a>
+                <a href="../pages/blog.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 lang-hi">ब्लॉग</a>
+                <a href="../pages/contact.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 lang-hi">संपर्क</a>
+                <a href="../pages/map.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 lang-hi">लोकेशन</a>
+
+                <a href="../index.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 lang-en hidden">Home</a>
+                <a href="../index.html#about" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 lang-en hidden">About</a>
+                <a href="../index.html#services" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 lang-en hidden">Services</a>
+                <a href="../pages/doctors.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 lang-en hidden">Doctors</a>
+                <a href="../pages/blog.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 lang-en hidden">Blog</a>
+                <a href="../pages/contact.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 lang-en hidden">Contact</a>
+                <a href="../pages/map.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 lang-en hidden">Location</a>
+                
+                <a href="appointment.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 lang-hi">अपॉइंटमेंट</a>
+                <a href="appointment.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 lang-en hidden">Appointment</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<script>
+// Language switching functionality
+function changeLanguage(lang) {
+    // Set the lang attribute of the HTML element
+    document.documentElement.lang = lang;
+    document.body.lang = lang;
+    document.body.dir = lang === 'hi' ? 'rtl' : 'ltr';
+    
+    // Toggle language classes
+    document.querySelectorAll('.lang-hi').forEach(el => {
+        el.style.display = lang === 'hi' ? 'block' : 'none';
+    });
+    document.querySelectorAll('.lang-en').forEach(el => {
+        el.style.display = lang === 'en' ? 'block' : 'none';
+    });
+    
+    // Update active language button
+    document.querySelectorAll('[onclick^="changeLanguage"]').forEach(btn => {
+        if (btn.id === 'lang-' + lang) {
+            btn.classList.add('bg-white', 'text-blue-700');
+            btn.classList.remove('hover:bg-blue-600', 'text-white');
+        } else {
+            btn.classList.remove('bg-white', 'text-blue-700');
+            btn.classList.add('hover:bg-blue-600', 'text-white');
+        }
+    });
+    
+    // Save language preference to localStorage
+    localStorage.setItem('preferredLanguage', lang);
+}
+
+// Check for saved language preference on page load
+document.addEventListener('DOMContentLoaded', function() {
+    const savedLanguage = localStorage.getItem('preferredLanguage') || 'hi';
+    changeLanguage(savedLanguage);
+});
+</script>
